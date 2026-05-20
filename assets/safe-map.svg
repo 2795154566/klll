@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="safe house map">
+  <rect width="480" height="320" rx="28" fill="#0F172A"/>
+  <path d="M74 72h332v176H74z" fill="#1E3A5F" opacity=".5"/>
+  <path d="M108 108h98v54h-98zM274 108h98v54h-98zM108 196h98v34h-98zM274 196h98v34h-98z" fill="#A8D8EA" opacity=".14"/>
+  <path d="M206 136h68M206 214h68M157 162v34M323 162v34" stroke="#FFE8A3" stroke-width="4" opacity=".5"/>
+  <circle cx="157" cy="136" r="10" fill="#7BE0BD"/>
+  <circle cx="323" cy="214" r="10" fill="#FFE8A3"/>
+  <rect x="320" y="44" width="86" height="22" rx="11" fill="#FFE8A3" opacity=".22"/>
+  <rect x="74" y="260" width="156" height="14" rx="7" fill="#F8FAFC" opacity=".16"/>
+</svg>

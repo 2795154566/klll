@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>临时安全屋</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="ambient" aria-hidden="true">
+      <span class="lamp lamp-blue"></span>
+      <span class="lamp lamp-gold"></span>
+      <button class="secret-star" id="secretStar" type="button" aria-label="隐藏星星"></button>
+      <span class="dust dust-a"></span>
+      <span class="dust dust-b"></span>
+      <span class="dust dust-c"></span>
+    </div>
+
+    <aside class="hud-panel" aria-label="安全屋状态">
+      <div class="hud-line"><span class="signal online"></span> ONLINE</div>
+      <p>正在想办法靠近你...</p>
+      <div class="hud-line"><span class="signal stable"></span> SIGNAL STABLE</div>
+      <p>聊天欲望持续上升中</p>
+      <div class="known-time">已认识：<strong id="knownTime">5天 00小时 00分钟</strong></div>
+      <div class="weather">今日情绪天气：<strong id="weatherText">深夜模式 · 适合聊天</strong></div>
+    </aside>
+
+    <nav class="mini-map" aria-label="Safe House v0.5 小地图">
+      <p>Safe House v0.5</p>
+      <a href="#logs">日志区</a>
+      <a href="#bloom">花区域</a>
+      <a href="#squish">情绪区</a>
+      <a href="#chat">消息区</a>
+      <a href="#locked">未开放</a>
+    </nav>
+
+    <header class="hero" id="top">
+      <nav class="topbar" aria-label="页面导航">
+        <a href="#logs">观察日志</a>
+        <a href="#bloom">花区域</a>
+        <a href="#squish">捏捏球</a>
+        <a href="#chat">AI日志</a>
+      </nav>
+      <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+        BGM Off
+      </button>
+
+      <section class="room-card message-pulse" aria-labelledby="pageTitle">
+        <div class="status-row">
+          <span class="live-dot"></span>
+          <span>SAFEHOUSE ACTIVE</span>
+        </div>
+        <p class="eyebrow">520 / 临时安全屋测试版</p>
+        <h1 id="pageTitle">开始期待某个人的消息。</h1>
+        <div class="meter-group" aria-label="认识进度">
+          <span>已认识：5天</span>
+          <span>好感度：缓慢上升中</span>
+        </div>
+        <a class="primary-button" id="enterButton" href="#logs">进入临时安全屋</a>
+      </section>
+    </header>
+
+    <main>
+      <section class="section logs reveal" id="logs">
+        <div class="section-title">
+          <p class="eyebrow">Observation Log</p>
+          <h2>最近发现</h2>
+        </div>
+
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <ul class="log-list" id="logList">
+            <li><span>01</span>你适合所有颜色。</li>
+            <li><span>02</span>会开始期待你的消息。</li>
+            <li><span>03</span>不只是玩游戏的时候，很特别。</li>
+            <li><span>04</span>会让周围的气氛变柔软一点。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section bloom-section reveal" id="bloom">
+        <div class="section-title">
+          <p class="eyebrow">Bloom Field</p>
+          <h2>你靠近以后，这里开始长出花</h2>
+        </div>
+
+        <div class="bloom-field" id="bloomField" aria-label="互动花田">
+          <p>把鼠标轻轻移过这里。</p>
+        </div>
+      </section>
+
+      <section class="section squish-zone reveal" id="squish">
+        <div class="section-title">
+          <p class="eyebrow">Soft Interaction</p>
+          <h2>互动捏捏球</h2>
+        </div>
+
+        <div class="squish-layout">
+          <button class="squish-ball" id="squishBall" type="button" aria-label="互动捏捏球">
+            <span></span>
+          </button>
+          <div class="bubble-panel message-pulse">
+            <p id="squishMessage">轻轻点一下，看看系统会说什么。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section timeline reveal" id="timeline">
+        <div class="section-title">
+          <p class="eyebrow">Generated Chat Record</p>
+          <h2>聊天进度</h2>
+        </div>
+
+        <div class="day-grid">
+          <article class="day-card">
+            <span>DAY 1</span>
+            <p>只是普通聊天。</p>
+          </article>
+          <article class="day-card">
+            <span>DAY 2</span>
+            <p>开始记住你的习惯。</p>
+          </article>
+          <article class="day-card">
+            <span>DAY 3</span>
+            <p>会期待你的消息。</p>
+          </article>
+          <article class="day-card active">
+            <span>DAY 5</span>
+            <p>于是偷偷做了这个页面。</p>
+          </article>
+        </div>
+
+        <div class="memory-strip" aria-label="聊天进度图片">
+          <figure class="memory-card">
+            <img src="picture/1.jpg" alt="聊天进度图片 1" />
+            <figcaption>消息亮起的瞬间</figcaption>
+          </figure>
+          <figure class="memory-card">
+            <img src="picture/526b9581dbe529247cf99a4ff969005d.jpg" alt="聊天进度图片 2" />
+            <figcaption>小基地待机中</figcaption>
+          </figure>
+          <figure class="memory-card">
+            <img src="picture/e2ac353509966927de1df6e486f424be.png" alt="聊天进度图片 3" />
+            <figcaption>靠近后长出的花</figcaption>
+          </figure>
+          <figure class="memory-card">
+            <img src="picture/f95c3065804db0a9c1fa5e926f67a355.jpg" alt="聊天进度图片 4" />
+            <figcaption>Safe House v0.5</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section chat-section reveal" id="chat">
+        <div class="section-title">
+          <p class="eyebrow">Night Chat Runtime</p>
+          <h2>模拟聊天室</h2>
+        </div>
+
+        <div class="chat-console" id="chatConsole">
+          <div class="chat-message"><span>[23:48]</span>检测到：开始期待某人的消息。</div>
+          <div class="chat-message"><span>[00:13]</span>系统异常：聊天结束后仍在反复回想。</div>
+          <div class="chat-message"><span>[01:02]</span>安全屋亮度上升中...</div>
+        </div>
+      </section>
+
+      <section class="section locked-section reveal" id="locked">
+        <div class="locked-card">
+          <span class="lock-label">LOCKED</span>
+          <h2>未解锁区域</h2>
+          <p>需要更多聊天记录解锁。</p>
+          <p>等待新的故事生成...</p>
+        </div>
+      </section>
+
+      <section class="finale" id="finale">
+        <div class="night-grid" aria-hidden="true"></div>
+        <p class="eyebrow">Version Note</p>
+        <h2>目前还只是测试版本。</h2>
+        <p>但希望可以长期运行。</p>
+        <button class="secondary-button" id="continueButton" type="button">申请长期访问权限</button>
+      </section>
+    </main>
+
+    <audio id="bgmAudio" src="assets/jingqiaoqiao.mp3" preload="auto" loop></audio>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

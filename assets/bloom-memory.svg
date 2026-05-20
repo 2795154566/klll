@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="bloom memory">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset=".56" stop-color="#1E3A5F"/>
+      <stop offset="1" stop-color="#3B4A38"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="130" cy="94" r="70" fill="#A8D8EA" opacity=".16"/>
+  <circle cx="356" cy="214" r="98" fill="#FFE8A3" opacity=".18"/>
+  <g opacity=".9">
+    <circle cx="214" cy="168" r="10" fill="#FFE8A3"/>
+    <circle cx="214" cy="146" r="16" fill="#A8D8EA"/>
+    <circle cx="236" cy="168" r="16" fill="#A8D8EA"/>
+    <circle cx="214" cy="190" r="16" fill="#A8D8EA"/>
+    <circle cx="192" cy="168" r="16" fill="#A8D8EA"/>
+  </g>
+  <path d="M0 260c98-42 182-38 272 0s154 26 208-6v66H0z" fill="#FFE8A3" opacity=".12"/>
+  <circle cx="92" cy="210" r="4" fill="#FFE8A3"/>
+  <circle cx="342" cy="104" r="4" fill="#F8FAFC"/>
+  <circle cx="390" cy="178" r="3" fill="#A8D8EA"/>
+</svg>
